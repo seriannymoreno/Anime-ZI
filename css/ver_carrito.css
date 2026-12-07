@@ -1,0 +1,137 @@
+/* Estilos generales */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #000000;
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Estilo de la tabla */
+table {
+    width: 100%;
+    max-width: 1000px;
+    color: #ffffff;
+    font-weight: 500;
+    margin: 0 auto;
+    background-image: url("../img/carrito_itachi.webp");
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    border-spacing: 0; 
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 10px; 
+    text-align: center;
+    margin: 0;
+}
+
+table th {
+    background-color: #21012b;
+    color: white;
+    font-weight: bold;
+    padding: 10px; 
+}
+
+/* Estilo de las celdas de la tabla */
+table td {
+    border-bottom: 1px solid #ff0000; 
+    background-color: rgba(0, 0, 0, 0.247);
+}
+
+table tr:last-child td {
+    border-bottom: none;
+}
+
+table tr {
+    margin: 0;
+}
+
+/* Estilo de los botones */
+.btn-eliminar {
+    background-color: transparent;
+    border: 2px solid #52006b;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: .8rem;
+    font-weight: 500;
+    transition: background-color 0.3s;
+    width: 70%; 
+}
+
+.btn-eliminar:hover {
+    box-shadow: 0 10px 20px  rgb(1, 255, 9);
+}
+
+.btncomprar {
+    display: inline-block;
+    margin: 20px auto;
+    text-align: center;
+    padding: 10px 20px;
+    background-image: linear-gradient(35deg,#ff0000,#21012b,#000); 
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-left: 10rem;
+    transition: background-color 0.3s ease;
+}
+
+.btncomprar:hover {
+    box-shadow: 0 10px 20px  rgb(1, 90, 255);
+}
+
+
+/* volver */
+
+.btn-volver {
+    display: inline-block;
+    margin: 20px auto;
+    text-align: center;
+    padding: 10px 20px;
+    background-image: linear-gradient(35deg,#a200ff,#21012b,#000); 
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-left: 10rem;
+    transition: background-color 0.3s ease;
+}
+
+.btn-volver:hover {
+    box-shadow: 0 10px 20px  rgb(162, 1, 255);
+}
+
+/* vacio */
+
+.carrito-vacio {
+    background-image: linear-gradient(35deg,#a200ff,#21012b,#000); 
+    border: 2px dashed #a200ff; 
+    border-radius: 8px; 
+    padding: 20px; 
+    margin: 20px auto; 
+    text-align: center; 
+    max-width: 400px; 
+    box-shadow: 0 4px 8px rgba(0, 119, 255, 0.836); 
+}
+
+.carrito-vacio p {
+    color: #ffffff; 
+    font-size: 20px; 
+    margin: 0; 
+    font-weight: bold; 
+}
+
+
+
+

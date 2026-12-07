@@ -1,0 +1,113 @@
+html {
+    font-size: 70.5%;   
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+   background-image: linear-gradient(to right,#000000,#000000); 
+    color: #fff;
+}
+
+.header {
+    background-image: linear-gradient(35deg,#ff0000,#21012b,#000); 
+    border: 2px solid #ffffff;
+    border-radius: 2rem;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 2em;
+    margin: 0;
+}
+
+.container {
+    width: 50%;
+    height: 55rem;
+    margin: 20px auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 10px 20px rgba(255, 0, 0, 0.521);
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group .form-control  {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #ff0000;
+    outline: none;
+    border-radius: 1rem;
+    background-color: #000;
+    box-sizing: border-box;
+    color: #fff;
+}
+.button-group {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 5px;
+    color: white;
+    text-decoration: none;
+    border-radius: 1rem;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+}
+
+.add-btn {
+    background-image: linear-gradient(35deg,#ff0000,#21012b,#000); 
+    margin-left: -5rem;
+}
+
+.back-btn {
+    background-image: linear-gradient(35deg,#21012b,#000); 
+}
+
+.back-btn:hover {
+    background-image: linear-gradient(35deg,#0051ff,#21012b); 
+}
+.add-btn:hover{
+    background-image: linear-gradient(35deg,#15ff00,#21012b); 
+
+}
+.img{
+    width: 50%;
+    height: 10rem;
+    margin-left: 12rem;
+    border-radius: 2rem;
+    box-shadow: 0 10px 20px rgba(10, 10, 10, 0.521);
+
+}
+.custom-select {
+    appearance: none; 
+    background-color: #fff;
+    background-image: url('../img\agregar_img.gif');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 12px 12px;
+    padding-right: 40px;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 2px solid #ff0000;
+    border-radius: 1rem;
+    font-size: 16px;
+}
+
+.custom-select:focus {
+    outline: none;
+    border-color: #ff0000;
+    box-shadow: 0 0 0 0.2rem rgba(255, 38, 38, 0.25);
+}
+

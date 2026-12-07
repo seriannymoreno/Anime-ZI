@@ -1,0 +1,89 @@
+/* General page styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #000000;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container for the success message */
+.success-message {
+    background-image: url("../img/fondo-carrito.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgb(255, 230, 0);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+}
+.success-message::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.24);
+    border-radius: 8px;
+    z-index: 1;
+}
+
+
+/* Title styling */
+.success-message h1 {
+    font-size: 2.5rem;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+/* Paragraph styling */
+.success-message p {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 30px;
+}
+
+/* Link button */
+a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #ff0000;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    border: 2px solid #490101;
+    cursor: pointer;
+    font-size: 1rem;
+    position: relative;
+    z-index: 1;
+    transition: none;
+}
+
+
+/* Make the page responsive */
+@media (max-width: 600px) {
+    .success-message {
+        padding: 20px;
+        width: 90%;
+    }
+
+    .success-message h1 {
+        font-size: 2rem;
+    }
+
+    .success-message p {
+        font-size: 1rem;
+    }
+
+    .success-message a {
+        padding: 8px 16px;
+    }
+}

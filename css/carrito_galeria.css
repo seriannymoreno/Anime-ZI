@@ -1,0 +1,140 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+    color: #ffffff;
+    font-weight: bolder;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-image: url("../img/faq-img.jpg");
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(255, 0, 0, 0.993);
+}
+
+.container::before {
+    content: "";
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    right: 0; 
+    bottom: 0; 
+    background-color: rgba(0, 0, 0, 0.5); /* Capa negra con 50% de opacidad */
+    border-radius: 8px; /* Asegura que la superposición tenga esquinas redondeadas */
+    z-index: 1; /* Coloca el pseudo-elemento por debajo del contenido */
+}
+
+.container > * { /* Para asegurarte de que el contenido esté encima de la superposición */
+    position: relative; /* Necesario para el z-index */
+    z-index: 2; /* Coloca el contenido por encima de la superposición */
+}
+/* Title */
+h1 {
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Cart Items */
+.cart-items {
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #ff0000;
+}
+
+th {
+    background-color: #21012b;
+    color: #ffffff;
+}
+
+/* tr:hover {
+    background-color: #f9f9f9;
+} */
+
+/* Product Image */
+img {
+    max-width: 100px;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* Total Section */
+.total {
+    margin-top: 20px;
+    text-align: right;
+    font-weight: bold;
+    font-size: 1.2em;
+
+}
+
+/* Buttons */
+.btn-proceder, .volver-btn {
+    background-color: #7e02a3;
+    color: white;
+    border: 2px solid #21012b;
+    padding: 10px 20px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+
+/* Form Styles */
+form {
+    display: inline-block;
+}
+
+input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+/* Action Buttons */
+button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #7e02a3;
+    border: 2px solid #21012b;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    box-shadow: 0 10px 20px  rgb(1, 255, 9);
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    th, td {
+        padding: 10px;
+        font-size: 0.9em;
+    }
+
+    .btn-proceder, .volver-btn {
+        width: 100%;
+        margin-top: 10px;
+    }
+}

@@ -1,0 +1,1056 @@
+html {
+    font-size: 70.5%;   
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: linear-gradient(20deg,#000000, #000000); 
+    color: #fff;
+}
+.container{
+    max-width: 50rem;
+    margin: 0 auto;
+}
+.heading-1 {
+    text-align: center;
+    font-weight: 500;
+    font-size: 2rem;
+    color: #ffffff; /* Cambiado a blanco */
+}
+
+
+/* navbar */
+.container-navbar {
+    background-image: linear-gradient(35deg,#ff0000,#21012b,#000); 
+    border: 2px solid #ffffff;
+    border-radius: 2rem;
+    position: fixed;
+    width: 100%;
+    z-index:999;
+    margin-top:.5rem;  
+}
+.fa-solid{
+    font-size: 1.8rem;
+}
+.fa-solid:hover{
+    color: #ff0000;
+
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.menu {
+    width: 100%;
+    height: 50px;
+    margin-left: 3px;
+    margin-top: 10px;
+    display: flex;
+    gap: 1rem;
+}
+
+.menu li {
+    list-style: none;
+    padding-top: 15px;
+}
+
+.menu a {
+    padding: 5px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: #ffffff;
+    font-weight: bolder;
+    text-transform: uppercase;
+    position: relative;
+}
+/* Estilos del menú desplegable */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #000000;
+    border-radius: 1rem;
+    min-width: 200px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: block;
+    transition: background 0.3s;
+}
+
+.dropdown-content a:hover {
+    background-image: linear-gradient(35deg,#ff0000,#21012b,#000);
+    border: 2px solid #fff;
+    border-radius: 1rem;
+    
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.titul{
+    font-size: 3rem;
+    margin-left: 38rem;
+    color:#ff0000;
+    font-weight: bolder;
+    margin-top: -.3rem;
+
+}
+.titul2{
+    position: relative;
+    left: -30px; 
+    font-size: 2.3rem;
+    font-weight: bolder;
+    color:#ffffff;
+    padding: 10px 20px;
+    z-index: 1;
+    margin-top: -.3rem;
+}
+/*carrito */
+
+.icon-car{
+    width: 35px;
+    height: 35px;
+    stroke:#ffffff;
+    margin-top: 1rem;
+}
+.icon-car:hover{
+    cursor: pointer;
+}
+img{
+    max-width: 100%;
+}
+
+.container-icon{
+    position: relative;
+
+}
+.count-products{
+    position: absolute;
+    top: 3.5rem;
+    right:18rem;
+
+    background-image: linear-gradient(20deg, #ff0000,#ff0000);
+    color: #ffffff;
+    width: 25px;
+    height: 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+
+}
+#contador-productos{
+    font-size: 10px;
+
+}
+/* compras */
+.container-car-products{
+    position: absolute;
+    top:2rem;
+    color: #ffffff;
+    right: 5px;
+    /* border: 2px solid #ffffff ; */
+    background-image: linear-gradient(35deg,#000000, #000000); 
+    /* background-image:linear-gradient(to right, #540375,#e14d2a, #cd104d);   */
+    width: 350px;
+    /* z-index: 1; */
+    box-shadow: 0 10px 20px rgba(255, 0, 0, 0.521); 
+    border-radius: 10px;
+
+
+}
+
+.car-product{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1 solid rgba(0, 0,0, 0.20);
+
+}
+.info-car-product{
+    display: flex;
+    justify-content: space-between;
+    flex: 0.8;
+
+}
+.titulo-producto-carrito{
+    font-size: 1.5rem;
+    margin-left: 5px;
+
+
+}
+.precio-producto-carrito{
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-left: 10px;
+
+}
+.cantidad-producto-carrito{
+    font-weight: 400;
+    font-size: 1.5rem;
+
+}
+.cart-total{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+    gap: 20px;
+}
+.cart-total h3{
+    font-size: 20px;
+    font-weight: 700;
+}
+.total-pagar{
+    font-size: 20px;
+    font-weight: 900;
+    text-align: center;
+}
+.hidden-cars{
+    display: none;/* esto es para ocultar la parte del carrito */ 
+}
+#comprar-btn {
+   background: transparent;
+    color: white;
+    border: none;
+    padding: 13px 13px; 
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1.5rem;
+    margin: 4px 0 20px 130px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    border-radius: 10px; 
+    transition: background-color 0.3s; /* Transición suave al pasar el ratón */
+}
+
+#comprar-btn:hover {
+    box-shadow: 0 10px 20px  rgba(0, 174, 255, 0.521);
+    
+}
+
+.eliminar-producto{
+   background: transparent;
+    border: none;
+    color: white;
+    padding: 10px 10px;
+    text-decoration: none;
+    font-size: 1.5rem;
+    margin: 4px 0px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    border-radius: 10px; /* Bordes redondeados */
+    transition: background-color 0.3s; /* Transición suave al pasar el ratón */
+}
+.eliminar-producto:hover{
+    box-shadow: 0 10px 20px  rgba(1, 255, 9, 0.795);
+
+}
+.container-icon .count-products {
+    background-color: #ff0000; /* Cambiado a rojo */
+    color: #ffffff;
+}
+
+/* camiseta perzonalizadas */
+
+.container2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.container2 h2 {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: bolder;
+    margin-top: 30px;
+    text-align: center;
+}
+.overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-14rem, -27rem);
+    z-index: 999;
+    cursor: move;
+    user-select: none;
+    font-size: 1.2rem;
+    color: rgb(146, 146, 146);
+}
+
+#textOverlay {
+    text-align: center;
+    width: 20%;
+    height: 30px;
+    line-height: 30px;
+    font-family: Arial, sans-serif;
+    outline: none;
+}
+/* Estilo para el formulario de opciones de texto */
+#textOptions {
+    background-color: #000000;
+    /* border: 1px solid #ccc; */
+    padding: 10px;
+    max-height: 250px;
+    overflow-y: auto; /* Agrega barra de desplazamiento vertical si es necesario */
+    width: 200px; 
+    margin-left: 10px;
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.788);
+    margin-top: -15rem;
+
+     /* Personalización del scroll */
+     scrollbar-width: thin; /* Ancho del scroll (puede ser 'thin', 'auto' o 'none') */
+     scrollbar-color: #ff0000 #000000;
+}
+#textOptions::-webkit-scrollbar {
+    width: 6px; /* Ancho del scrollbar para navegadores WebKit */
+}
+
+#textOptions::-webkit-scrollbar-thumb {
+    background-color: #888; /* Color del scrollbar */
+    border-radius: 4px; /* Borde del scrollbar */
+}
+
+#textOptions::-webkit-scrollbar-track {
+    background-color: #f9f9f9; /* Fondo del scrollbar */
+}
+
+#textOptions::-webkit-scrollbar-thumb:hover {
+    background-color: #555; /* Color del scrollbar al pasar el cursor sobre él */
+}
+
+#textOptions label {
+    display: block;
+    margin-bottom: 5px;
+}
+.textformu{
+    margin-left: -.2rem;
+}
+
+#textOptions input[type="text"],
+#textOptions select {
+    width: calc(100% - 16px); /* Ancho ajustado para compensar el padding */
+    padding: 4px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-bottom: 4px;
+    outline: none;
+}
+
+/* Estilo para el botón "Agregar Texto" con clase .add-text-btn */
+.add-text-btn {
+    background-color: #ff0000;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    margin-bottom: 8px;
+    border-radius: 2rem;
+    margin-top: 1.3rem;
+
+}
+
+.add-text-btn:hover {
+    background-image: linear-gradient(35deg,#ff0000,#21012b,#000); 
+}
+
+/* Estilo para el botón "Aplicar" con clase .apply-btn */
+.apply-btn {
+    background-color: #ff0000;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 2rem;
+    cursor: pointer;
+}
+
+.apply-btn:hover {
+    background-image: linear-gradient(35deg,#ff0000,#21012b,#000); 
+}
+
+.menu-select {
+    width: 100%;
+    height: 10rem;
+    /* background-image: linear-gradient(35deg,#21012b,#21012b);  */
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: -7px;
+}
+
+.color-select {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.color-select h3 {
+    position: absolute; 
+    top: -10px; 
+    left: 0; 
+    margin-top: 0; 
+    margin-bottom: 10px; 
+}
+
+.text2 {
+    font-size: 1.3rem;
+    color: #fff;
+    margin-left: 11rem;
+    font-weight: bolder;
+}
+
+
+.color-select div {
+    background: rgb(6, 147, 207);
+    width: 35px;
+    height: 35px;
+    margin-top: 10px;
+    border-radius: 50%;
+    margin-right: 10px;
+    cursor: pointer;  
+    border: 2px solid #ffffff;  
+}
+
+/* cuello redondos */
+.color-select .blanco {
+    background: rgb(255, 255, 255);
+    margin-left: 10px;
+}
+
+.color-select .negro {
+    background: rgb(0, 0, 0);
+}
+
+.color-select .amarillo {
+    background: #ffd900;
+} 
+
+.color-select .naranja {
+    background: rgb(255, 123, 0);
+}
+
+.color-select .rojo {
+    background: rgb(255, 0, 17);
+}
+
+.color-select .rosa {
+    background: rgb(255, 136, 205);
+}
+
+.color-select .violeta {
+    background: #b700ff;
+}
+
+.color-select .azul {
+    background: rgb(97, 160, 231);
+}
+
+.color-select .verde {
+    background: rgb(0, 255, 21);
+}
+
+.images {
+    z-index: 1;
+}
+
+#tshirt-canvas {
+    margin-right: 20rem; /* Espacio entre el lienzo y el menú de selección de imágenes */
+}
+/*  */
+.tshirt-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#tshirt-canvas {
+    z-index: 1;
+}
+
+.color-camiseta {
+    position: relative;
+    z-index: 0;
+    padding-top:5rem;
+}
+
+/* .tshirt-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+
+.image-menu {
+    display: flex;
+    flex-direction: column;
+    margin-right: 5rem; 
+    margin-left: -2rem;
+}
+
+.image-menu label {
+    order: -1; /* Coloca el label primero */
+}
+
+.image-menu .image-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Crea tres columnas de igual tamaño */
+    gap: 5px; 
+}
+
+/* Estilos para el contenedor que tiene el scroll */
+.image-options {
+    max-height: 200px; /* Altura máxima para el contenedor */
+    overflow-y: auto; /* Habilita el desplazamiento vertical si es necesario */
+
+    /* Personalización del scrollbar */
+    scrollbar-width: thin; /* Ancho del scrollbar (reemplaza al scrollbar del sistema) */
+    scrollbar-color: #ff0000 transparent; 
+}
+
+/* Estilos para el scrollbar en navegadores WebKit (como Chrome, Safari) */
+.image-options::-webkit-scrollbar {
+    width: 8px; /* Ancho del scrollbar */
+}
+
+/* Estilos para la barra del scrollbar en navegadores WebKit */
+.image-options::-webkit-scrollbar-thumb {
+    background-color: #ff0000; /* Color de fondo de la barra del scrollbar */
+    border-radius: 4px; /* Radio de borde de la barra del scrollbar */
+}
+.images{
+    margin-left: -30rem;
+}
+
+.buscador {
+    margin-top: 10px;
+    margin-left: -3px;
+    font-size: 1.5rem;
+}
+
+.buscador2 {
+    outline: none;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 2px solid #ff0000;
+    border-radius: 2rem;
+    width: 15rem;
+    height: 2rem;
+    font-size: 1rem;
+    padding: 0 2rem;
+    background-image: linear-gradient(20deg, #000000, #000000);
+    color: #fff;
+    cursor: pointer;
+}
+
+::placeholder {
+    color: #ffffff;
+}
+
+#imageSearch::placeholder {
+    color: #ffffff;
+}
+/* menu-derecha */
+.image-menu-right {
+    width: 270px;
+    height: 150px;
+    padding: 10px;
+    background-image: linear-gradient(35deg,#ff0000,#21012b,#000); 
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    color: #ffffff;
+    margin-right: -25rem;
+}
+
+.image-menu-right h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.image-menu-right .image-options2 {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.image-menu-right .image-options2 img {
+    width: 50px;
+    height: 50px;
+    margin: 5px;
+    cursor: pointer;
+}
+/* Estilos para la nueva sección */
+.front-section {
+    position: fixed;
+    top: 10%;
+    left: 10%;
+    width: 80%;
+    height: 80%;
+    background-image: linear-gradient(35deg,#ff0000,#21012b,#000); 
+    z-index: 999;
+    display: none; /* Inicialmente oculto */
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+    border-radius: 10px;
+    color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.548);
+}
+
+.front-section img,
+.front-section video {
+    max-width: 30%;
+    max-height: 80%;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.image-menu-right {
+    position: relative;
+    z-index: 100;
+    padding: 20px;
+}
+
+/* .qr-icon {
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    margin-left: 20px;
+} */
+.fas{
+    font-size: 3.5rem;
+    margin-left: 20px;
+    color: #ffffff;
+}
+.textqr{
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-left: 10px;
+}
+
+/* .menu-select {
+    display: flex;
+    flex-direction: column;
+}
+
+.color-select {
+    margin-bottom: 20px;
+}
+
+.overlay {
+    margin-top: 20px;
+} */
+.carousel-controls {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.carousel-controls button {
+    background: rgb(0, 0, 0);
+    color: white;
+    border: none;
+    padding: 15px;
+    margin-left: 30px;
+    margin-right: 30px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+.carousel-controls button:hover{
+    background-color: #ff0000;
+}
+.carousel-controls button:focus {
+    outline: none;
+}
+.qr-number{
+    font-size: 2rem;
+    margin-top: 1rem;
+    font-weight: 400;
+}
+.imagen-carrusel{
+    height: 25rem;
+}
+.video-carrusel{
+    width: 30%;
+}
+/* subir img */
+
+.image-menu img {
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border-color 0.3s ease;
+    margin: 5px;
+}
+
+.image-menu img:hover {
+    border-color: #ff0000;
+    border-radius: 2rem;
+    padding: 5px;
+}
+
+.color-camiseta {
+    width: 100%;
+    height: 40rem;
+    margin-right: 10rem;
+    margin-top: 5rem;
+}
+
+.dentro {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-100%, 15%);
+    width: 10rem;
+    height: 10rem;
+}
+/* Estilos para el input de carga de imágenes y el botón */
+.subir-img{
+    margin-top: 35px;
+    outline: none;
+    background-color: #000000;
+    border: 2px solid #ff0000;
+    color: #fff;
+    border-radius: 2rem;
+    cursor: pointer; /* Cambia el cursor al pasar por encima */
+}
+
+
+.btn1 {
+    background-color: #000000; /* Color de fondo */
+    border: 2px solid #ff0000;
+    color: white; /* Color del texto */
+    padding: 10px 10px; /* Espaciado interno */
+    margin-top: 10px;
+    border-radius: 2rem;
+    width: 30%;
+    cursor: pointer; /* Cambia el cursor al pasar por encima */
+}
+
+/* Estilo al pasar el mouse sobre el botón */
+.btn1:hover {
+    background-color: #ff0000;
+
+}
+
+
+
+label {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+    color: #ffffff;
+    margin-left: 50px;
+} 
+
+/* input {
+    padding: 10px;
+    margin-bottom: 15px;
+    width: 230px;
+    height: 40px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.boton {
+    background-color: #2980b9;
+    width: 10%;
+    height: 30px;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-left: 10px;
+    margin-right: 10px;
+} */
+
+button:hover {
+    background-color: #2c3e50;
+}
+
+#imageInput {
+    margin-bottom: 15px;
+    outline: none;
+    background-color: #ccc;
+}
+
+/* Carrito de compras */
+.container-car-products {
+    /* position: fixed; */
+    top: 4rem;
+    right: 10px;
+    width: 300px;
+    height: 500px;
+    background-color: #fff;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.521);
+    transition: transform 0.3s ease;
+    transform: translateX(100%); 
+    z-index: 999;
+    overflow-y: auto; 
+}
+.container-car-products.show {
+    transform: translateX(0);
+}
+.container-car-products h2 {
+    text-align: center;
+    padding: 10px;
+}
+.container-car-products form {
+    padding: 10px;
+}
+.container-car-products form label {
+    display: block;
+    margin: 10px 0 5px;
+}
+.container-car-products form input,
+.container-car-products form select {
+    width: 100%;
+    height: 15%;
+    padding: 8px;
+    margin-bottom: 10px;
+    outline: none;
+}
+.container-car-products form .button {
+    background-color: #000000;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    margin-top: -8px;
+    border-radius: 2rem;
+    display: block;
+    font-size: 1.2rem;
+}
+.container-car-products form .button:hover {
+    box-shadow: 0 10px 20px rgba(255, 0, 0, 0.521);
+}
+.hidden-cars {
+    display: none;
+}
+.hidden {
+    display: none;
+}
+
+
+/* Estilos para el scrollbar */
+.container-car-products::-webkit-scrollbar {
+    width: 10px;
+}
+
+.container-car-products::-webkit-scrollbar-track {
+    background: #000000;
+}
+
+.container-car-products::-webkit-scrollbar-thumb {
+    background: #000000;
+    border: 2px solid #fff;
+    border-radius: 10px;
+}
+
+.container-car-products::-webkit-scrollbar-thumb:hover {
+    background: #ff0000;
+}
+.text-pago{
+    display: flex;
+    align-items: center;
+}
+.text-pago{
+    margin-right: 10px;
+}
+.form-group input[type="checkbox"] {
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    margin-left: 10px;
+    margin-top: 15px;
+    border: 2px solid #ff0000; 
+    border-radius: 5px; 
+    position: relative;
+    cursor: pointer;
+}
+.form-group input[type="checkbox"]:checked {
+    background-color: #ff0000; 
+    border-color: #ff0000;
+}
+.form-group input[type="checkbox"]:checked::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 6px;
+    width: 6px;
+    height: 10px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+.success-message {
+    background-color: #d4edda; 
+    color: #008cff; 
+    padding: 10px 20px; 
+    margin: 15px 0;
+    border: 1px solid #c3e6cb;
+    border-radius: 5px; 
+    font-size: 16px; 
+    display: inline-block;
+}
+.back-button {
+    background-color: #007bff; 
+    color: white; 
+    border: none; 
+    padding: 10px 20px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-size: 16px; 
+    margin-top: 10px; 
+    transition: background-color 0.3s; 
+}
+
+.back-button:hover {
+    background-color: #0056b3; 
+}
+
+
+/* RESPONSIVE  */
+/* ********************************** */
+/*       MEDIA QUERIES -- 768px       */
+/* ********************************** */
+
+@media (max-width: 768px) {
+	html {
+		font-size: 55%;
+	}
+    .container-navbar{
+         margin-top: rem;
+    }
+    .icon-car{
+        /* margin-left: 55rem; */
+        height: 45px;
+        /* margin-left: 18rem; */
+    }
+    .titulo3{
+        display: none;
+    }
+    .titulo2 {
+        display:none;
+       
+    }
+    .count-products{
+        top: 5rem;
+        left: 61rem;
+    }
+    .fa-user{
+        margin-left: 8rem;
+    }
+    .container-car-products{
+        /* top:170rem; */
+        width: 250px;
+
+    }
+    #comprar-btn{
+        margin-left: 10rem;
+    }
+    .logo{
+        margin-left: 50rem;
+    }
+    .texto-informativo{
+        margin-left: .5rem;
+    }
+    .texto-adicional{
+        font-size: .5rem;
+        padding: 0;
+    }
+	.heading-1 {
+		font-size: 2.3rem;
+	}
+    .item{
+        margin-left: -3rem;
+        width: 15rem;
+    }
+
+}
+/* ********************************** */
+/*       MEDIA QUERIES -- 468px       */
+/* ********************************** */
+@media (max-width: 468px) {
+    html {
+		font-size: 46%;
+	}
+    .container-navbar {
+        padding: 0.5rem 0;
+    }
+    .icon-car {
+        width: 30px;
+        height: 30px;
+    }
+    .count-products {
+        top: 4rem;
+        left: 5rem;
+    }
+    .fa-user {
+        margin-left: 8rem;
+    }
+    .container-car-products {
+        width: 200px;
+    }
+    #comprar-btn {
+        margin-left: 8rem;
+    }
+    .logo {
+        margin-left: 10rem;
+    }
+    .heading-1 {
+        font-size: 2rem;
+    }
+    .item {
+        margin-left: -1rem;
+        width: 15rem;
+    }
+    .menu {
+        top: 60px;
+        left: 5px;
+        width: 200px;
+    }
+    .menu a {
+        font-size: 1rem;
+    }
+}
+
+

@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;  
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: linear-gradient(35deg,#ff0000,#0077ff,#21012b,#000); 
+    color: #ffffff;
+}
+
+.container-form {
+    width: 100%;
+    height: 50rem;
+    display: flex;
+    justify-content: space-around;
+    transition:  all .5s ease-out;
+}
+
+.welcome-back {
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.message {
+    padding: 1.5rem;
+    color: #fff;
+    font-size: medium;
+}
+
+.message h2 {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: bolder;
+    padding: 1rem 0;
+}
+
+.message button {
+    padding: 1rem;
+    font-weight: 400;
+    background-image: linear-gradient(35deg,#ff0000,#21012b,#000); 
+    border-radius: 1rem;
+    border: 2px solid #ffffff;
+    outline: none;
+    cursor: pointer;
+    font-size: .9rem;
+    margin-top: 2rem;
+    transition: all .3s ease-in;
+    color: #ffffff;
+}
+
+.message button:hover {
+    background-color: #21012b;
+}
+
+.formulario {
+    width: 400px;
+    height: 38rem;
+    padding: 1rem;
+    margin: 2rem;
+    background-color: rgb(51, 51, 51, 0.602);
+    text-align: center;
+}
+
+.create-account {
+    padding: 2rem 0;
+    font-size: 1.5rem;
+}
+
+.iconos {
+    width: 200px;
+    display: flex;
+    justify-content: space-around;
+    margin: auto;
+}
+a{
+    color: #fff;
+    margin-top: .3rem;
+}
+
+.border-icon{
+    height: 20px;
+    width: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    border: solid thin #f7fbff;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    transition: all .3s ease-in;
+}
+.in{ 
+    margin-right: -2rem;
+}
+
+.border-icon:hover {
+    background-image: linear-gradient(35deg,#ff0000,#21012b,#000); 
+    cursor: pointer;
+}
+
+.cuenta-gratis {
+    padding: 2rem 0;
+}
+
+.formulario input {
+    width: 70%;
+    display: block;
+    margin: auto;
+    margin-bottom: 1.5rem;
+    background-color: transparent;
+    border: none;
+    border-bottom: #ffffff thin solid;
+    text-align: center;
+    outline: none;
+    padding: .2rem 0;
+    font-size: .9rem;
+    color: #fff;
+}
+
+.formulario input[type="submit"] {
+    width: 60%;
+    margin: auto;
+    border: solid 2px #ffffff ;
+    padding: .7rem;
+    border-radius: 1rem;
+    background-image: linear-gradient(35deg,#ff0000,#21012b,#000); 
+    font-weight: 600;
+    margin-top: 1.5rem;
+    font-size: .8rem;
+    cursor: pointer;
+    color: #ffffff;
+}
+
+.sign-in {
+    position: absolute;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.sign-in.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.sign-up.active {
+    opacity: 0;
+    visibility: hidden;
+}

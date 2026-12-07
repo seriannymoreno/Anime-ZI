@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini juego</title>
+    <link rel="stylesheet" href="../css/game.css">
+</head>
+<body>
+    
+    <div class="memory-game">
+        <div class="stats">
+            <p>Tiempo: <span id="time">0</span> segundos</p>
+            <p>pares: <span id="matches">0</span></p>
+            <p>Intentos: <span id="attempts">0</span></p>
+            <p>Puntos: <span id="points">0</span></p>
+            <button onclick="resetGame()" class="boton">Reiniciar Juego</button>
+            <button class="back-button"><a href="../paginas_php/recomp.php">Volver</a></button> 
+        </div>
+        <div class="cards" id="memory-cards"></div>
+    </div>
+    <script src="../js/game.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,14 @@
+# Dependencias / sistema
+.DS_Store
+Thumbs.db
+
+# Configuración local (credenciales)
+php/conex.php
+
+# Archivos subidos por usuarios (mantener la carpeta)
+php/uploads_images/*
+!php/uploads_images/.gitkeep
+
+# Temporales
+*.log
+*.tmp

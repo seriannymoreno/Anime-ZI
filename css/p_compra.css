@@ -1,0 +1,90 @@
+/* Estilos generales para el cuerpo */
+body {
+    font-family:Arial, Helvetica, sans-serif;
+   background-color: #000;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Encabezado del formulario */
+h1 {
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Contenedor del formulario */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    background-image: url("../img/fondoformu.jpg");
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 10px 10px rgb(0, 89, 255);
+}
+
+/* Estilos para las etiquetas y campos de entrada */
+label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+    color: #fffdfd;
+}
+
+/* Estilos para los campos de entrada */
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* Estilos para el botón de enviar */
+.btn1{
+    background-color: transparent;
+    border: 2px solid #21012b;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+    width: 50%; 
+    margin-left: 7rem;
+}
+
+.btn1:hover {
+    box-shadow: 0 10px 20px  rgb(1, 255, 9); 
+}
+.btn2{
+    display: inline-block;
+    margin: 20px auto;
+    text-align: center;
+    padding: 10px 20px;
+    background-image: linear-gradient(35deg,#a200ff,#21012b,#000); 
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-left: 3rem;
+    transition: background-color 0.3s ease;
+
+}
+.btn2:hover {
+    box-shadow: 0 10px 20px  rgb(162, 1, 255); 
+}
+
+/* Estilo para mensajes de error */
+.error {
+    color: red;
+    margin-top: 10px;
+    text-align: center;
+}
